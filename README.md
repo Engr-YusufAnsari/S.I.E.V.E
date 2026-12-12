@@ -1,0 +1,2 @@
+# SIEVE
+SIEVE (Synthetic-content Identification Engine with Verification Escalation) is a research framework proposing a user-controlled, four-layer cascade for identifying AI-generated social media content. Includes experimental code and benchmark evaluations covering detection accuracy, cross-dataset generalisation, short-text degradation, adversarial robustness, and false positives across English, Hinglish, and Marathi-English text.
