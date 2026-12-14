@@ -1,0 +1,260 @@
+{
+ "tau": 0.5702329917657201,
+ "baseline_fused": {
+  "n": 9736,
+  "auc": 0.9908634355902464,
+  "tpr_at_5fpr": 0.9625864746576309
+ },
+ "ablation": {
+  "all_23_features": {
+   "n_features": 23,
+   "stylo": {
+    "n": 9736,
+    "auc": 0.9911603831133926,
+    "tpr_at_5fpr": 0.9647042213751236
+   },
+   "fused": {
+    "n": 9736,
+    "auc": 0.9908634355902464,
+    "tpr_at_5fpr": 0.9625864746576309
+   }
+  },
+  "drop_length": {
+   "n_features": 21,
+   "stylo": {
+    "n": 9736,
+    "auc": 0.9851792852600839,
+    "tpr_at_5fpr": 0.941126641253706
+   },
+   "fused": {
+    "n": 9736,
+    "auc": 0.9889176310676077,
+    "tpr_at_5fpr": 0.9495976281236764
+   }
+  },
+  "drop_lexical": {
+   "n_features": 20,
+   "stylo": {
+    "n": 9736,
+    "auc": 0.98847891504954,
+    "tpr_at_5fpr": 0.9449385853451927
+   },
+   "fused": {
+    "n": 9736,
+    "auc": 0.989717047858415,
+    "tpr_at_5fpr": 0.9541154877876606
+   }
+  },
+  "drop_sentence_shape": {
+   "n_features": 20,
+   "stylo": {
+    "n": 9736,
+    "auc": 0.9903373382400985,
+    "tpr_at_5fpr": 0.9577862487646478
+   },
+   "fused": {
+    "n": 9736,
+    "auc": 0.9904762862657142,
+    "tpr_at_5fpr": 0.9610334603981364
+   }
+  },
+  "drop_punctuation": {
+   "n_features": 14,
+   "stylo": {
+    "n": 9736,
+    "auc": 0.9875775888489076,
+    "tpr_at_5fpr": 0.9483269800931808
+   },
+   "fused": {
+    "n": 9736,
+    "auc": 0.9898076221746149,
+    "tpr_at_5fpr": 0.9548214033601581
+   }
+  },
+  "drop_digits_and_case": {
+   "n_features": 21,
+   "stylo": {
+    "n": 9736,
+    "auc": 0.9906552530256317,
+    "tpr_at_5fpr": 0.9615981928561345
+   },
+   "fused": {
+    "n": 9736,
+    "auc": 0.9907960636253175,
+    "tpr_at_5fpr": 0.9611746435126359
+   }
+  },
+  "drop_format_artefacts": {
+   "n_features": 20,
+   "stylo": {
+    "n": 9736,
+    "auc": 0.9533346435211505,
+    "tpr_at_5fpr": 0.7955668502047155
+   },
+   "fused": {
+    "n": 9736,
+    "auc": 0.9827226032782688,
+    "tpr_at_5fpr": 0.9158548637582945
+   }
+  },
+  "drop_redundancy": {
+   "n_features": 22,
+   "stylo": {
+    "n": 9736,
+    "auc": 0.9913369551352206,
+    "tpr_at_5fpr": 0.963998305802626
+   },
+   "fused": {
+    "n": 9736,
+    "auc": 0.9906538693991799,
+    "tpr_at_5fpr": 0.961457009741635
+   }
+  },
+  "drop_length+format_artefacts": {
+   "n_features": 18,
+   "stylo": {
+    "n": 9736,
+    "auc": 0.9248982462481505,
+    "tpr_at_5fpr": 0.6929267259635747
+   },
+   "fused": {
+    "n": 9736,
+    "auc": 0.9777119597317873,
+    "tpr_at_5fpr": 0.9003247211633488
+   }
+  },
+  "only_length": {
+   "n_features": 2,
+   "stylo": {
+    "n": 9736,
+    "auc": 0.8005829484324019,
+    "tpr_at_5fpr": 0.3752294225610617
+   },
+   "fused": {
+    "n": 9736,
+    "auc": 0.9745761832440815,
+    "tpr_at_5fpr": 0.8891712551178879
+   }
+  },
+  "only_lexical": {
+   "n_features": 3,
+   "stylo": {
+    "n": 9736,
+    "auc": 0.7538646416335646,
+    "tpr_at_5fpr": 0.3591698432867429
+   },
+   "fused": {
+    "n": 9736,
+    "auc": 0.9698992065381247,
+    "tpr_at_5fpr": 0.8709586333474516
+   }
+  },
+  "only_sentence_shape": {
+   "n_features": 3,
+   "stylo": {
+    "n": 9736,
+    "auc": 0.7146675685782478,
+    "tpr_at_5fpr": 0.2561767612593534
+   },
+   "fused": {
+    "n": 9736,
+    "auc": 0.9667696563694526,
+    "tpr_at_5fpr": 0.8622052802484823
+   }
+  },
+  "only_punctuation": {
+   "n_features": 9,
+   "stylo": {
+    "n": 9736,
+    "auc": 0.8097082575731331,
+    "tpr_at_5fpr": 0.38232387406466184
+   },
+   "fused": {
+    "n": 9736,
+    "auc": 0.9704995407690589,
+    "tpr_at_5fpr": 0.8747705774389383
+   }
+  },
+  "only_digits_and_case": {
+   "n_features": 2,
+   "stylo": {
+    "n": 9736,
+    "auc": 0.635810785676848,
+    "tpr_at_5fpr": 0.11642218037151328
+   },
+   "fused": {
+    "n": 9736,
+    "auc": 0.9662258379574395,
+    "tpr_at_5fpr": 0.856275589439503
+   }
+  },
+  "only_format_artefacts": {
+   "n_features": 3,
+   "stylo": {
+    "n": 9736,
+    "auc": 0.7921699940488097,
+    "tpr_at_5fpr": 0.31295825685914636
+   },
+   "fused": {
+    "n": 9736,
+    "auc": 0.9760002009451338,
+    "tpr_at_5fpr": 0.8855004941409007
+   }
+  },
+  "only_redundancy": {
+   "n_features": 1,
+   "stylo": {
+    "n": 9736,
+    "auc": 0.6482346868871964,
+    "tpr_at_5fpr": 0.24120429196668083
+   },
+   "fused": {
+    "n": 9736,
+    "auc": 0.9684796590148398,
+    "tpr_at_5fpr": 0.8675702385994635
+   }
+  }
+ },
+ "hinglish_control": {
+  "hinglish_human": {
+   "n": 5000,
+   "fpr_at_tau": 0.9728,
+   "fpr_ci95": [
+    0.9679,
+    0.977
+   ],
+   "fpr_at_0_5": 0.9892,
+   "mean_score": 0.8054,
+   "mean_word": 0.848,
+   "mean_char": 0.7285,
+   "mean_stylo": 0.7855
+  },
+  "english_human_normalised": {
+   "n": 5000,
+   "fpr_at_tau": 0.7264,
+   "fpr_ci95": [
+    0.7139,
+    0.7386
+   ],
+   "fpr_at_0_5": 0.819,
+   "mean_score": 0.6771,
+   "mean_word": 0.6713,
+   "mean_char": 0.6863,
+   "mean_stylo": 0.6805
+  },
+  "english_human_original_format": {
+   "n": 5000,
+   "fpr_at_tau": 0.7922,
+   "fpr_ci95": [
+    0.7807,
+    0.8032
+   ],
+   "fpr_at_0_5": 0.8678,
+   "mean_score": 0.7255,
+   "mean_word": 0.6473,
+   "mean_char": 0.7252,
+   "mean_stylo": 0.8561
+  }
+ },
+ "hinglish_control_note": "english sets are length-matched to the Hinglish sentences and drawn from held-out RAID human texts; 'normalised' = lowercase + no punctuation, the same format as the Hinglish data"
+}
