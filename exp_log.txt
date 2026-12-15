@@ -1,0 +1,242 @@
+18:45:15 clean sample 48464 | train 38728 | test 9736
+18:45:15 Training the RAID detector. This takes several minutes, and only happens once.
+18:46:24 clean sample 48464 | train 38728 | test 9736
+18:46:24 Training the RAID detector. This takes several minutes, and only happens once.
+18:48:14 Detector trained and cached. tau = 0.5702 (your first full run gave 0.5716)
+18:48:29 sanity check, fused on RAID test: {'n': 9736, 'auc': 0.9908634355902464, 'tpr_at_5fpr': 0.9625864746576309} (first run: AUC 0.991, TPR@5%FPR 0.962)
+18:48:29 A) stylometric ablation. Computing features (a few minutes)...
+18:48:47   [1/16] all_23_features                stylo AUC 0.991 | fused AUC 0.991 | elapsed 0m 02s | left ~0m 30s
+18:48:49   [2/16] drop_length                    stylo AUC 0.985 | fused AUC 0.989 | elapsed 0m 04s | left ~0m 28s
+18:48:51   [3/16] drop_lexical                   stylo AUC 0.988 | fused AUC 0.990 | elapsed 0m 06s | left ~0m 26s
+18:48:53   [4/16] drop_sentence_shape            stylo AUC 0.990 | fused AUC 0.990 | elapsed 0m 08s | left ~0m 25s
+18:48:55   [5/16] drop_punctuation               stylo AUC 0.988 | fused AUC 0.990 | elapsed 0m 10s | left ~0m 22s
+18:48:57   [6/16] drop_digits_and_case           stylo AUC 0.991 | fused AUC 0.991 | elapsed 0m 12s | left ~0m 20s
+18:48:59   [7/16] drop_format_artefacts          stylo AUC 0.953 | fused AUC 0.983 | elapsed 0m 14s | left ~0m 18s
+18:49:01   [8/16] drop_redundancy                stylo AUC 0.991 | fused AUC 0.991 | elapsed 0m 16s | left ~0m 16s
+18:49:03   [9/16] drop_length+format_artefacts   stylo AUC 0.925 | fused AUC 0.978 | elapsed 0m 18s | left ~0m 14s
+18:49:04   [10/16] only_length                    stylo AUC 0.801 | fused AUC 0.975 | elapsed 0m 19s | left ~0m 11s
+18:49:04   [11/16] only_lexical                   stylo AUC 0.754 | fused AUC 0.970 | elapsed 0m 19s | left ~0m 08s
+18:49:05   [12/16] only_sentence_shape            stylo AUC 0.715 | fused AUC 0.967 | elapsed 0m 19s | left ~0m 06s
+18:49:06   [13/16] only_punctuation               stylo AUC 0.810 | fused AUC 0.970 | elapsed 0m 20s | left ~0m 04s
+18:49:06   [14/16] only_digits_and_case           stylo AUC 0.636 | fused AUC 0.966 | elapsed 0m 21s | left ~0m 03s
+18:49:07   [15/16] only_format_artefacts          stylo AUC 0.792 | fused AUC 0.976 | elapsed 0m 22s | left ~0m 01s
+18:49:07   [16/16] only_redundancy                stylo AUC 0.648 | fused AUC 0.968 | elapsed 0m 22s | left ~0m 00s
+18:49:07 B) Hinglish control
+18:49:08 English human sentences available (from held-out RAID humans): 32312
+18:49:15 Packed results. SEND THIS FILE: C:\Users\Yusuf\Downloads\Research Paper\raid_results\SIEVE_RESULTS_TO_SEND.zip
+18:49:15 EXP1 done in 2m 52s
+18:49:38 Loaded cached RAID detector: C:\Users\Yusuf\Downloads\Research Paper\raid_results\det_raid.pkl | tau = 0.5702
+18:49:57 clean test: AI recall at tau = 0.963, human FPR at tau = 0.050
+18:49:57 Streaming train.csv for attacked texts (held-out sources only)...
+18:49:59   reading train.csv:   0.6% | elapsed 0m 01s | left ~3m 36s | attacked rows seen 17,033 | kept 697
+18:50:02   reading train.csv:   2.5% | elapsed 0m 05s | left ~3m 20s | attacked rows seen 136,951 | kept 4542
+18:50:06   reading train.csv:   4.4% | elapsed 0m 08s | left ~3m 14s | attacked rows seen 229,444 | kept 7570
+18:50:09   reading train.csv:   5.9% | elapsed 0m 11s | left ~3m 00s | attacked rows seen 338,052 | kept 7570
+18:50:11   reading train.csv:   7.4% | elapsed 0m 13s | left ~2m 52s | attacked rows seen 458,046 | kept 7570
+18:50:14   reading train.csv:   9.0% | elapsed 0m 16s | left ~2m 49s | attacked rows seen 578,043 | kept 7570
+18:50:19   reading train.csv:  12.6% | elapsed 0m 22s | left ~2m 33s | attacked rows seen 679,756 | kept 8327
+18:50:23   reading train.csv:  14.6% | elapsed 0m 25s | left ~2m 29s | attacked rows seen 794,871 | kept 10042
+18:50:27   reading train.csv:  16.7% | elapsed 0m 29s | left ~2m 26s | attacked rows seen 911,269 | kept 11757
+18:50:29   reading train.csv:  18.5% | elapsed 0m 32s | left ~2m 22s | attacked rows seen 995,681 | kept 11757
+18:50:32   reading train.csv:  20.1% | elapsed 0m 34s | left ~2m 18s | attacked rows seen 1,115,678 | kept 11757
+18:50:36   reading train.csv:  22.1% | elapsed 0m 38s | left ~2m 17s | attacked rows seen 1,235,675 | kept 11757
+18:50:42   reading train.csv:  26.0% | elapsed 0m 44s | left ~2m 07s | attacked rows seen 1,355,674 | kept 12100
+18:50:46   reading train.csv:  28.3% | elapsed 0m 48s | left ~2m 02s | attacked rows seen 1,452,515 | kept 12100
+18:50:50   reading train.csv:  30.4% | elapsed 0m 53s | left ~2m 01s | attacked rows seen 1,572,469 | kept 12100
+18:50:54   reading train.csv:  32.4% | elapsed 0m 56s | left ~1m 58s | attacked rows seen 1,653,301 | kept 12100
+18:50:58   reading train.csv:  34.3% | elapsed 1m 00s | left ~1m 56s | attacked rows seen 1,773,287 | kept 12100
+18:51:02   reading train.csv:  36.4% | elapsed 1m 05s | left ~1m 53s | attacked rows seen 1,893,278 | kept 12100
+18:51:08   reading train.csv:  39.5% | elapsed 1m 10s | left ~1m 48s | attacked rows seen 2,013,268 | kept 12100
+18:51:13   reading train.csv:  42.7% | elapsed 1m 16s | left ~1m 42s | attacked rows seen 2,110,187 | kept 12100
+18:51:17   reading train.csv:  44.3% | elapsed 1m 19s | left ~1m 40s | attacked rows seen 2,230,002 | kept 12100
+18:51:20   reading train.csv:  45.7% | elapsed 1m 22s | left ~1m 38s | attacked rows seen 2,310,990 | kept 12100
+18:51:23   reading train.csv:  47.1% | elapsed 1m 25s | left ~1m 36s | attacked rows seen 2,430,924 | kept 12100
+18:51:25   reading train.csv:  48.4% | elapsed 1m 28s | left ~1m 34s | attacked rows seen 2,550,857 | kept 12100
+18:51:29   reading train.csv:  49.9% | elapsed 1m 31s | left ~1m 32s | attacked rows seen 2,670,790 | kept 12100
+18:51:35   reading train.csv:  53.2% | elapsed 1m 37s | left ~1m 25s | attacked rows seen 2,767,710 | kept 12100
+18:51:38   reading train.csv:  54.9% | elapsed 1m 41s | left ~1m 23s | attacked rows seen 2,887,667 | kept 12100
+18:51:43   reading train.csv:  56.7% | elapsed 1m 45s | left ~1m 20s | attacked rows seen 2,968,674 | kept 12100
+18:51:46   reading train.csv:  58.3% | elapsed 1m 49s | left ~1m 18s | attacked rows seen 3,088,673 | kept 12100
+18:51:50   reading train.csv:  59.8% | elapsed 1m 52s | left ~1m 15s | attacked rows seen 3,208,667 | kept 12100
+18:51:55   reading train.csv:  61.6% | elapsed 1m 57s | left ~1m 13s | attacked rows seen 3,328,667 | kept 12100
+18:52:02   reading train.csv:  65.4% | elapsed 2m 04s | left ~1m 05s | attacked rows seen 3,425,535 | kept 12100
+18:52:05   reading train.csv:  67.1% | elapsed 2m 08s | left ~1m 02s | attacked rows seen 3,545,480 | kept 12100
+18:52:09   reading train.csv:  68.8% | elapsed 2m 12s | left ~0m 59s | attacked rows seen 3,645,242 | kept 12100
+18:52:13   reading train.csv:  70.3% | elapsed 2m 15s | left ~0m 57s | attacked rows seen 3,746,299 | kept 12100
+18:52:16   reading train.csv:  71.8% | elapsed 2m 18s | left ~0m 54s | attacked rows seen 3,866,279 | kept 12100
+18:52:20   reading train.csv:  73.4% | elapsed 2m 22s | left ~0m 51s | attacked rows seen 3,986,267 | kept 12100
+18:52:27   reading train.csv:  76.8% | elapsed 2m 29s | left ~0m 45s | attacked rows seen 4,098,835 | kept 12100
+18:52:31   reading train.csv:  78.8% | elapsed 2m 33s | left ~0m 41s | attacked rows seen 4,213,977 | kept 12100
+18:52:34   reading train.csv:  80.5% | elapsed 2m 36s | left ~0m 38s | attacked rows seen 4,313,225 | kept 12100
+18:52:38   reading train.csv:  82.5% | elapsed 2m 41s | left ~0m 34s | attacked rows seen 4,433,219 | kept 12100
+18:52:44   reading train.csv:  85.6% | elapsed 2m 46s | left ~0m 28s | attacked rows seen 4,530,076 | kept 12100
+18:52:48   reading train.csv:  87.7% | elapsed 2m 50s | left ~0m 23s | attacked rows seen 4,650,031 | kept 12100
+18:52:51   reading train.csv:  89.8% | elapsed 2m 54s | left ~0m 19s | attacked rows seen 4,730,881 | kept 12100
+18:52:55   reading train.csv:  91.8% | elapsed 2m 57s | left ~0m 15s | attacked rows seen 4,850,869 | kept 12100
+18:52:59   reading train.csv:  93.9% | elapsed 3m 01s | left ~0m 11s | attacked rows seen 4,970,860 | kept 12100
+18:53:05   reading train.csv:  96.5% | elapsed 3m 07s | left ~0m 06s | attacked rows seen 5,090,850 | kept 12100
+18:53:15 attacked sample: 12037 texts, 7640 human
+18:53:15 Scoring...
+18:53:35 Packed results. SEND THIS FILE: C:\Users\Yusuf\Downloads\Research Paper\raid_results\SIEVE_RESULTS_TO_SEND.zip
+18:53:35 EXP2 done in 3m 58s
+18:54:08 Loaded cached RAID detector: C:\Users\Yusuf\Downloads\Research Paper\raid_results\det_raid.pkl | tau = 0.5702
+18:54:10 set RAID_test  n=2000 (human 1000, AI 1000)
+18:54:10 set MAGE       n=1500 (human 750, AI 750)
+18:54:10 set HC3        n=1500 (human 750, AI 750)
+19:00:19 Loaded cached RAID detector: C:\Users\Yusuf\Downloads\Research Paper\raid_results\det_raid.pkl | tau = 0.5702
+19:00:21 set RAID_test  n=2000 (human 1000, AI 1000)
+19:00:21 set MAGE       n=1500 (human 750, AI 750)
+19:00:21 set HC3        n=1500 (human 750, AI 750)
+19:00:50 Loaded cached RAID detector: C:\Users\Yusuf\Downloads\Research Paper\raid_results\det_raid.pkl | tau = 0.5702
+19:00:52 set RAID_test  n=2000 (human 1000, AI 1000)
+19:00:52 set MAGE       n=1500 (human 750, AI 750)
+19:00:52 set HC3        n=1500 (human 750, AI 750)
+19:01:58 Loaded cached RAID detector: C:\Users\Yusuf\Downloads\Research Paper\raid_results\det_raid.pkl | tau = 0.5702
+19:02:00 set RAID_test  n=2000 (human 1000, AI 1000)
+19:02:00 set MAGE       n=1500 (human 750, AI 750)
+19:02:00 set HC3        n=1500 (human 750, AI 750)
+19:02:50 Loaded cached RAID detector: C:\Users\Yusuf\Downloads\Research Paper\raid_results\det_raid.pkl | tau = 0.5702
+19:02:52 set RAID_test  n=2000 (human 1000, AI 1000)
+19:02:52 set MAGE       n=1500 (human 750, AI 750)
+19:02:52 set HC3        n=1500 (human 750, AI 750)
+19:08:09 Loaded cached RAID detector: C:\Users\Yusuf\Downloads\Research Paper\raid_results\det_raid.pkl | tau = 0.5702
+19:08:11 set RAID_test  n=2000 (human 1000, AI 1000)
+19:08:11 set MAGE       n=1500 (human 750, AI 750)
+19:08:11 set HC3        n=1500 (human 750, AI 750)
+19:08:39 Downloading/loading RoBERTa detector (first run downloads about 500 MB)...
+19:34:12 RoBERTa labels: {0: 'Fake', 1: 'Real'}
+19:34:12 Downloading/loading GPT-2 small (first run downloads about 550 MB)...
+19:38:18 RoBERTa pilot AUC on training-split sample: 0.819
+19:38:18 === RAID_test ===
+19:39:34   RoBERTa 200/2000 | elapsed 1m 05s | left ~9m 46s
+19:40:44   RoBERTa 400/2000 | elapsed 2m 14s | left ~8m 57s
+19:41:57   RoBERTa 600/2000 | elapsed 3m 28s | left ~8m 05s
+19:43:01   RoBERTa 800/2000 | elapsed 4m 32s | left ~6m 48s
+19:44:05   RoBERTa 1000/2000 | elapsed 5m 35s | left ~5m 35s
+19:45:11   RoBERTa 1200/2000 | elapsed 6m 41s | left ~4m 27s
+19:46:35   RoBERTa 1400/2000 | elapsed 8m 06s | left ~3m 28s
+19:47:50   RoBERTa 1600/2000 | elapsed 9m 20s | left ~2m 20s
+19:49:04   RoBERTa 1800/2000 | elapsed 10m 34s | left ~1m 10s
+19:50:20   RoBERTa 2000/2000 | elapsed 11m 51s | left ~0m 00s
+19:52:45   GPT-2 200/2000 | elapsed 2m 24s | left ~21m 38s
+19:55:09   GPT-2 400/2000 | elapsed 4m 48s | left ~19m 14s
+19:56:56   GPT-2 600/2000 | elapsed 6m 35s | left ~15m 22s
+19:58:35   GPT-2 800/2000 | elapsed 8m 14s | left ~12m 21s
+20:00:08   GPT-2 1000/2000 | elapsed 9m 47s | left ~9m 47s
+20:01:42   GPT-2 1200/2000 | elapsed 11m 21s | left ~7m 34s
+20:03:19   GPT-2 1400/2000 | elapsed 12m 58s | left ~5m 33s
+20:04:51   GPT-2 1600/2000 | elapsed 14m 30s | left ~3m 37s
+20:06:21   GPT-2 1800/2000 | elapsed 16m 00s | left ~1m 46s
+20:07:49   GPT-2 2000/2000 | elapsed 17m 28s | left ~0m 00s
+20:07:49   SIEVE_fused_RAIDtrained    AUC 0.992 | TPR@5%FPR 0.963
+20:07:49   RoBERTa_OpenAI             AUC 0.840 | TPR@5%FPR 0.585
+20:07:50   GPT2_loglik                AUC 0.763 | TPR@5%FPR 0.368
+20:07:50   GPT2_logrank               AUC 0.780 | TPR@5%FPR 0.393
+20:07:50 === MAGE ===
+20:08:35   RoBERTa 200/1500 | elapsed 0m 43s | left ~4m 44s
+20:09:19   RoBERTa 400/1500 | elapsed 1m 27s | left ~4m 00s
+20:10:03   RoBERTa 600/1500 | elapsed 2m 11s | left ~3m 17s
+20:10:49   RoBERTa 800/1500 | elapsed 2m 57s | left ~2m 35s
+20:11:34   RoBERTa 1000/1500 | elapsed 3m 42s | left ~1m 51s
+20:12:18   RoBERTa 1200/1500 | elapsed 4m 26s | left ~1m 06s
+20:13:02   RoBERTa 1400/1500 | elapsed 5m 10s | left ~0m 22s
+20:13:24   RoBERTa 1500/1500 | elapsed 5m 33s | left ~0m 00s
+20:14:50   GPT-2 200/1500 | elapsed 1m 25s | left ~9m 13s
+20:16:18   GPT-2 400/1500 | elapsed 2m 53s | left ~7m 57s
+20:17:45   GPT-2 600/1500 | elapsed 4m 20s | left ~6m 30s
+20:19:19   GPT-2 800/1500 | elapsed 5m 54s | left ~5m 10s
+20:20:44   GPT-2 1000/1500 | elapsed 7m 19s | left ~3m 39s
+20:22:09   GPT-2 1200/1500 | elapsed 8m 44s | left ~2m 11s
+20:23:40   GPT-2 1400/1500 | elapsed 10m 15s | left ~0m 43s
+20:24:26   GPT-2 1500/1500 | elapsed 11m 01s | left ~0m 00s
+20:24:26   SIEVE_fused_RAIDtrained    AUC 0.715 | TPR@5%FPR 0.153
+20:24:26   RoBERTa_OpenAI             AUC 0.733 | TPR@5%FPR 0.280
+20:24:26   GPT2_loglik                AUC 0.643 | TPR@5%FPR 0.291
+20:24:26   GPT2_logrank               AUC 0.658 | TPR@5%FPR 0.295
+20:24:26 === HC3 ===
+20:25:10   RoBERTa 200/1500 | elapsed 0m 42s | left ~4m 39s
+20:25:54   RoBERTa 400/1500 | elapsed 1m 26s | left ~3m 57s
+20:26:38   RoBERTa 600/1500 | elapsed 2m 10s | left ~3m 15s
+20:27:22   RoBERTa 800/1500 | elapsed 2m 54s | left ~2m 32s
+20:28:05   RoBERTa 1000/1500 | elapsed 3m 37s | left ~1m 48s
+20:28:47   RoBERTa 1200/1500 | elapsed 4m 19s | left ~1m 04s
+20:29:30   RoBERTa 1400/1500 | elapsed 5m 02s | left ~0m 21s
+20:29:53   RoBERTa 1500/1500 | elapsed 5m 25s | left ~0m 00s
+20:31:22   GPT-2 200/1500 | elapsed 1m 29s | left ~9m 41s
+20:32:57   GPT-2 400/1500 | elapsed 3m 03s | left ~8m 25s
+20:34:21   GPT-2 600/1500 | elapsed 4m 28s | left ~6m 43s
+20:35:50   GPT-2 800/1500 | elapsed 5m 57s | left ~5m 12s
+20:37:18   GPT-2 1000/1500 | elapsed 7m 24s | left ~3m 42s
+20:38:42   GPT-2 1200/1500 | elapsed 8m 49s | left ~2m 12s
+20:40:06   GPT-2 1400/1500 | elapsed 10m 13s | left ~0m 43s
+20:40:49   GPT-2 1500/1500 | elapsed 10m 55s | left ~0m 00s
+20:40:49   SIEVE_fused_RAIDtrained    AUC 0.835 | TPR@5%FPR 0.357
+20:40:49   RoBERTa_OpenAI             AUC 0.983 | TPR@5%FPR 0.932
+20:40:49   GPT2_loglik                AUC 0.994 | TPR@5%FPR 0.976
+20:40:49   GPT2_logrank               AUC 0.997 | TPR@5%FPR 0.991
+20:40:49 Packed results. SEND THIS FILE: C:\Users\Yusuf\Downloads\Research Paper\raid_results\SIEVE_RESULTS_TO_SEND.zip
+20:40:49 EXP3 done in 1h 32m
+07:33:49 Device: cpu | tier 0.5B | models Qwen/Qwen2.5-0.5B + Qwen/Qwen2.5-0.5B-Instruct
+07:33:51 Loaded cached RAID detector: C:\Users\Yusuf\Downloads\Research Paper\raid_results\det_raid.pkl | tau = 0.5702
+07:33:52 TweepFake found: C:\Users\Yusuf\Downloads\Research Paper\Literature Papers and Datasets\TweepFake
+07:49:03 Device: cpu | tier 0.5B | models Qwen/Qwen2.5-0.5B + Qwen/Qwen2.5-0.5B-Instruct
+07:49:05 Loaded cached RAID detector: C:\Users\Yusuf\Downloads\Research Paper\raid_results\det_raid.pkl | tau = 0.5702
+07:49:07 TweepFake found: C:\Users\Yusuf\Downloads\Research Paper\Literature Papers and Datasets\TweepFake
+09:16:12 Device: cpu | tier 0.5B | models Qwen/Qwen2.5-0.5B + Qwen/Qwen2.5-0.5B-Instruct
+09:16:14 Loaded cached RAID detector: C:\Users\Yusuf\Downloads\Research Paper\raid_results\det_raid.pkl | tau = 0.5702
+09:16:15 TweepFake found: C:\Users\Yusuf\Downloads\Research Paper\Literature Papers and Datasets\TweepFake
+09:18:21 Device: cpu | tier 0.5B | models Qwen/Qwen2.5-0.5B + Qwen/Qwen2.5-0.5B-Instruct
+09:18:23 Loaded cached RAID detector: C:\Users\Yusuf\Downloads\Research Paper\raid_results\det_raid.pkl | tau = 0.5702
+09:18:24 TweepFake NOT found. Skipping it. (Put train.csv, validation.csv, test.csv in 'Literature Papers and Datasets\TweepFake' to include it.)
+09:18:24 set RAID_test  n=400 (human 200, AI 200)
+09:18:24 set MAGE       n=400 (human 200, AI 200)
+09:18:24 set HC3        n=400 (human 200, AI 200)
+09:18:58 Loading Qwen/Qwen2.5-0.5B (observer/base) and Qwen/Qwen2.5-0.5B-Instruct (performer/instruct)...
+09:25:56 WARNING: no header found in C:\Users\Yusuf\Downloads\Research Paper\ai_hinglish.csv. First row: ['What a thrilling match yaar! Last over me heart beat hi ruk gayi thi. India ne toh dil jeet liya aaj!', 'what a thrilling match yaar last over me heart beat hi ruk gayi thi india ne toh dil jeet liya aaj', 'hinglish', 'cricket match', 'gemini-flash-lite-latest', '2026-12-09']
+09:25:56 AI Hinglish file: C:\Users\Yusuf\Downloads\Research Paper\ai_hinglish.csv | rows: 400 | {'hinglish': 200, 'marathi_english': 200}
+09:25:59 Loaded cached RAID detector: C:\Users\Yusuf\Downloads\Research Paper\raid_results\det_raid.pkl | tau = 0.5702
+09:26:05 Packed results. SEND THIS FILE: C:\Users\Yusuf\Downloads\Research Paper\raid_results\SIEVE_RESULTS_TO_SEND.zip
+09:26:06 EXP5 done in 0m 09s
+09:26:33 RoBERTa pilot AUC on training sample: 0.819
+09:27:25 Qwen smoke test OK (16 texts in 52.0s). Example scores: [-0.2  -3.03 -1.09] [-1.02 -1.16 -1.07]
+09:27:25 === RAID_test ===
+09:38:18   Qwen pair 200/400 | elapsed 10m 50s | left ~10m 50s
+09:51:07   Qwen pair 400/400 | elapsed 23m 40s | left ~0m 00s
+09:53:08   GPT-2 200/400 | elapsed 2m 01s | left ~2m 01s
+09:55:05   GPT-2 400/400 | elapsed 3m 57s | left ~0m 00s
+09:56:14   RoBERTa 200/400 | elapsed 1m 08s | left ~1m 08s
+09:57:29   RoBERTa 400/400 | elapsed 2m 24s | left ~0m 00s
+09:57:29   SIEVE_fused_RAIDtrained        AUC 0.992 | TPR@5%FPR 0.980
+09:57:29   Binoculars_style_Qwen          AUC 0.800 | TPR@5%FPR 0.630
+09:57:29   FastDetectGPT_Qwen             AUC 0.780 | TPR@5%FPR 0.560
+09:57:29   GPT2_loglik                    AUC 0.749 | TPR@5%FPR 0.490
+09:57:29   GPT2_logrank                   AUC 0.770 | TPR@5%FPR 0.500
+09:57:29   RoBERTa_OpenAI                 AUC 0.836 | TPR@5%FPR 0.595
+09:57:29 === MAGE ===
+10:08:51   Qwen pair 200/400 | elapsed 11m 21s | left ~11m 21s
+10:21:41   Qwen pair 400/400 | elapsed 24m 11s | left ~0m 00s
+10:23:49   GPT-2 200/400 | elapsed 2m 07s | left ~2m 07s
+10:26:03   GPT-2 400/400 | elapsed 4m 21s | left ~0m 00s
+10:27:03   RoBERTa 200/400 | elapsed 1m 00s | left ~1m 00s
+10:27:52   RoBERTa 400/400 | elapsed 1m 49s | left ~0m 00s
+10:27:52   SIEVE_fused_RAIDtrained        AUC 0.711 | TPR@5%FPR 0.150
+10:27:52   Binoculars_style_Qwen          AUC 0.629 | TPR@5%FPR 0.270
+10:27:52   FastDetectGPT_Qwen             AUC 0.623 | TPR@5%FPR 0.300
+10:27:52   GPT2_loglik                    AUC 0.615 | TPR@5%FPR 0.300
+10:27:52   GPT2_logrank                   AUC 0.629 | TPR@5%FPR 0.315
+10:27:52   RoBERTa_OpenAI                 AUC 0.733 | TPR@5%FPR 0.255
+10:27:52 === HC3 ===
+10:38:14   Qwen pair 200/400 | elapsed 10m 21s | left ~10m 21s
+10:49:19   Qwen pair 400/400 | elapsed 21m 26s | left ~0m 00s
+10:50:57   GPT-2 200/400 | elapsed 1m 38s | left ~1m 38s
+10:52:32   GPT-2 400/400 | elapsed 3m 12s | left ~0m 00s
+10:53:16   RoBERTa 200/400 | elapsed 0m 44s | left ~0m 44s
+10:54:01   RoBERTa 400/400 | elapsed 1m 29s | left ~0m 00s
+10:54:01   SIEVE_fused_RAIDtrained        AUC 0.816 | TPR@5%FPR 0.290
+10:54:01   Binoculars_style_Qwen          AUC 0.972 | TPR@5%FPR 0.870
+10:54:01   FastDetectGPT_Qwen             AUC 0.947 | TPR@5%FPR 0.765
+10:54:01   GPT2_loglik                    AUC 0.996 | TPR@5%FPR 0.990
+10:54:01   GPT2_logrank                   AUC 0.998 | TPR@5%FPR 1.000
+10:54:01   RoBERTa_OpenAI                 AUC 0.982 | TPR@5%FPR 0.935
+10:54:01 Packed results. SEND THIS FILE: C:\Users\Yusuf\Downloads\Research Paper\raid_results\SIEVE_RESULTS_TO_SEND.zip
+10:54:01 EXP4 done in 1h 35m

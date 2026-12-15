@@ -1,0 +1,106 @@
+07:46:21 === RAID pipeline start === Namespace(raid='C:\\Users\\Yusuf\\Downloads\\train.csv', out='C:\\Users\\Yusuf\\Downloads\\raid_results', mage='C:\\Users\\Yusuf\\Downloads\\Complete content Papers and Datasets\\MAGE Machine-generated Text Detection in the Wild train.csv', hc3='C:\\Users\\Yusuf\\Downloads\\Complete content Papers and Datasets\\HC3 Human ChatGPT Comparison Corpus all.jsonl', hing='C:\\Users\\Yusuf\\Downloads\\Complete content Papers and Datasets\\hing_unzipped\\code-mixed-nlp-main\\L3Cube-HingLID\\all.txt', chunksize=40000, k_ai=400, k_human=4400, k_adv=2000, resample=False, max_chunks=0)
+07:46:21 
+07:46:21 ##### STAGE 1/8: read the big RAID file and draw samples (longest stage, has a progress bar)   | total time so far 0m 00s #####
+07:46:21 COLUMNS: ['id', 'adv_source_id', 'source_id', 'model', 'decoding', 'repetition_penalty', 'attack', 'domain', 'title', 'prompt', 'generation']
+07:46:22   READING FILE:   0.6% done | elapsed 0m 01s | time left for this stage ~ 3m 13s | rows seen 39,980
+07:46:25   READING FILE:   2.5% done | elapsed 0m 04s | time left for this stage ~ 3m 01s | rows seen 159,898
+07:46:30   READING FILE:   4.4% done | elapsed 0m 09s | time left for this stage ~ 3m 18s | rows seen 279,853
+07:46:34   READING FILE:   5.9% done | elapsed 0m 13s | time left for this stage ~ 3m 38s | rows seen 399,850
+07:46:39   READING FILE:   7.4% done | elapsed 0m 18s | time left for this stage ~ 3m 53s | rows seen 519,844
+07:46:46   READING FILE:   9.0% done | elapsed 0m 25s | time left for this stage ~ 4m 19s | rows seen 639,841
+07:46:58   READING FILE:  12.6% done | elapsed 0m 37s | time left for this stage ~ 4m 17s | rows seen 759,833
+07:47:04   READING FILE:  14.6% done | elapsed 0m 43s | time left for this stage ~ 4m 16s | rows seen 879,821
+07:47:12   READING FILE:  16.7% done | elapsed 0m 51s | time left for this stage ~ 4m 18s | rows seen 999,816
+07:47:18   READING FILE:  18.5% done | elapsed 0m 57s | time left for this stage ~ 4m 15s | rows seen 1,119,812
+07:47:25   READING FILE:  20.1% done | elapsed 1m 04s | time left for this stage ~ 4m 15s | rows seen 1,239,809
+07:47:35   READING FILE:  22.1% done | elapsed 1m 14s | time left for this stage ~ 4m 23s | rows seen 1,359,806
+07:47:50   READING FILE:  26.0% done | elapsed 1m 29s | time left for this stage ~ 4m 14s | rows seen 1,479,805
+07:47:58   READING FILE:  28.3% done | elapsed 1m 37s | time left for this stage ~ 4m 06s | rows seen 1,599,781
+07:52:30 === RAID pipeline start === Namespace(raid='C:\\Users\\Yusuf\\Downloads\\train.csv', out='C:\\Users\\Yusuf\\Downloads\\raid_results', mage='C:\\Users\\Yusuf\\Downloads\\Complete content Papers and Datasets\\MAGE Machine-generated Text Detection in the Wild train.csv', hc3='C:\\Users\\Yusuf\\Downloads\\Complete content Papers and Datasets\\HC3 Human ChatGPT Comparison Corpus all.jsonl', hing='C:\\Users\\Yusuf\\Downloads\\Complete content Papers and Datasets\\hing_unzipped\\code-mixed-nlp-main\\L3Cube-HingLID\\all.txt', chunksize=40000, k_ai=400, k_human=4400, k_adv=2000, resample=False, max_chunks=0)
+07:52:30 
+07:52:30 ##### STAGE 1/8: read the big RAID file and draw samples (longest stage, has a progress bar)   | total time so far 0m 00s #####
+07:52:30 COLUMNS: ['id', 'adv_source_id', 'source_id', 'model', 'decoding', 'repetition_penalty', 'attack', 'domain', 'title', 'prompt', 'generation']
+07:52:32   READING FILE:   0.6% done | elapsed 0m 02s | time left for this stage ~ 5m 15s | rows seen 39,980
+07:52:39   READING FILE:   2.5% done | elapsed 0m 08s | time left for this stage ~ 5m 16s | rows seen 159,898
+07:52:45   READING FILE:   4.4% done | elapsed 0m 14s | time left for this stage ~ 5m 20s | rows seen 279,853
+07:52:50   READING FILE:   5.9% done | elapsed 0m 19s | time left for this stage ~ 5m 10s | rows seen 399,850
+07:52:55   READING FILE:   7.4% done | elapsed 0m 24s | time left for this stage ~ 5m 03s | rows seen 519,844
+07:53:01   READING FILE:   9.0% done | elapsed 0m 30s | time left for this stage ~ 5m 11s | rows seen 639,841
+07:53:12   READING FILE:  12.6% done | elapsed 0m 41s | time left for this stage ~ 4m 50s | rows seen 759,833
+07:53:19   READING FILE:  14.6% done | elapsed 0m 48s | time left for this stage ~ 4m 42s | rows seen 879,821
+07:53:26   READING FILE:  16.7% done | elapsed 0m 55s | time left for this stage ~ 4m 38s | rows seen 999,816
+07:53:32   READING FILE:  18.5% done | elapsed 1m 01s | time left for this stage ~ 4m 30s | rows seen 1,119,812
+07:53:37   READING FILE:  20.1% done | elapsed 1m 06s | time left for this stage ~ 4m 24s | rows seen 1,239,809
+07:53:47   READING FILE:  22.1% done | elapsed 1m 16s | time left for this stage ~ 4m 30s | rows seen 1,359,806
+07:54:01   READING FILE:  26.0% done | elapsed 1m 30s | time left for this stage ~ 4m 16s | rows seen 1,479,805
+07:54:08   READING FILE:  28.3% done | elapsed 1m 37s | time left for this stage ~ 4m 06s | rows seen 1,599,781
+07:54:15   READING FILE:  30.4% done | elapsed 1m 44s | time left for this stage ~ 4m 00s | rows seen 1,719,735
+07:54:22   READING FILE:  32.4% done | elapsed 1m 51s | time left for this stage ~ 3m 53s | rows seen 1,839,724
+07:54:29   READING FILE:  34.3% done | elapsed 1m 59s | time left for this stage ~ 3m 48s | rows seen 1,959,710
+07:54:40   READING FILE:  36.4% done | elapsed 2m 09s | time left for this stage ~ 3m 46s | rows seen 2,079,701
+07:54:53   READING FILE:  39.5% done | elapsed 2m 22s | time left for this stage ~ 3m 38s | rows seen 2,199,691
+07:55:04   READING FILE:  42.7% done | elapsed 2m 33s | time left for this stage ~ 3m 25s | rows seen 2,319,611
+07:55:10   READING FILE:  44.3% done | elapsed 2m 39s | time left for this stage ~ 3m 20s | rows seen 2,439,426
+07:55:16   READING FILE:  45.7% done | elapsed 2m 45s | time left for this stage ~ 3m 15s | rows seen 2,559,356
+07:55:22   READING FILE:  47.1% done | elapsed 2m 51s | time left for this stage ~ 3m 13s | rows seen 2,679,290
+07:55:29   READING FILE:  48.4% done | elapsed 2m 58s | time left for this stage ~ 3m 10s | rows seen 2,799,223
+07:55:38   READING FILE:  49.9% done | elapsed 3m 07s | time left for this stage ~ 3m 07s | rows seen 2,919,156
+07:55:51   READING FILE:  53.2% done | elapsed 3m 20s | time left for this stage ~ 2m 55s | rows seen 3,039,109
+07:55:57   READING FILE:  54.9% done | elapsed 3m 26s | time left for this stage ~ 2m 50s | rows seen 3,159,066
+07:56:05   READING FILE:  56.7% done | elapsed 3m 34s | time left for this stage ~ 2m 44s | rows seen 3,279,057
+07:56:13   READING FILE:  58.3% done | elapsed 3m 42s | time left for this stage ~ 2m 39s | rows seen 3,399,056
+07:56:20   READING FILE:  59.8% done | elapsed 3m 49s | time left for this stage ~ 2m 34s | rows seen 3,519,050
+07:56:30   READING FILE:  61.6% done | elapsed 3m 59s | time left for this stage ~ 2m 29s | rows seen 3,639,050
+07:56:44   READING FILE:  65.4% done | elapsed 4m 13s | time left for this stage ~ 2m 14s | rows seen 3,759,037
+07:56:51   READING FILE:  67.1% done | elapsed 4m 20s | time left for this stage ~ 2m 07s | rows seen 3,878,982
+07:56:59   READING FILE:  68.8% done | elapsed 4m 28s | time left for this stage ~ 2m 01s | rows seen 3,998,947
+07:57:07   READING FILE:  70.3% done | elapsed 4m 36s | time left for this stage ~ 1m 56s | rows seen 4,118,935
+07:57:14   READING FILE:  71.8% done | elapsed 4m 43s | time left for this stage ~ 1m 51s | rows seen 4,238,915
+07:57:23   READING FILE:  73.4% done | elapsed 4m 52s | time left for this stage ~ 1m 46s | rows seen 4,358,903
+07:57:37   READING FILE:  76.8% done | elapsed 5m 06s | time left for this stage ~ 1m 32s | rows seen 4,478,890
+07:57:44   READING FILE:  78.8% done | elapsed 5m 13s | time left for this stage ~ 1m 24s | rows seen 4,598,871
+07:57:51   READING FILE:  80.5% done | elapsed 5m 20s | time left for this stage ~ 1m 17s | rows seen 4,718,864
+07:58:01   READING FILE:  82.5% done | elapsed 5m 30s | time left for this stage ~ 1m 10s | rows seen 4,838,858
+07:58:12   READING FILE:  85.6% done | elapsed 5m 41s | time left for this stage ~ 0m 57s | rows seen 4,958,837
+07:58:20   READING FILE:  87.7% done | elapsed 5m 49s | time left for this stage ~ 0m 48s | rows seen 5,078,792
+07:58:28   READING FILE:  89.8% done | elapsed 5m 57s | time left for this stage ~ 0m 40s | rows seen 5,198,777
+07:58:35   READING FILE:  91.8% done | elapsed 6m 04s | time left for this stage ~ 0m 32s | rows seen 5,318,765
+07:58:44   READING FILE:  93.9% done | elapsed 6m 13s | time left for this stage ~ 0m 24s | rows seen 5,438,756
+07:58:57   READING FILE:  96.5% done | elapsed 6m 26s | time left for this stage ~ 0m 14s | rows seen 5,558,746
+07:59:09   READING FILE: 100% done
+07:59:26 Stats: {"rows": 5614564, "human": 160450, "seconds": 399}
+07:59:26 clean sample 48464 AI share 0.726 | adv sample 21992
+07:59:29 
+07:59:29 ##### STAGE 2/8: train the detector on RAID sample (3 models, a few minutes each)   | total time so far 6m 58s #####
+07:59:29 E1 train 38728 test 9736
+08:00:24   word fit 55
+08:01:37   char fit 128
+08:02:47   stylo fit 198
+08:02:47 
+08:02:47 ##### STAGE 3/8: test on held-out RAID texts   | total time so far 10m 16s #####
+08:03:26 E1 fused {'n': 9736, 'acc': 0.9605587510271159, 'f1': 0.9730412805391744, 'auc': 0.9907674864174446, 'tpr_at_5fpr': 0.9620217421996329}
+08:03:26 
+08:03:26 ##### STAGE 4/8: short-text test (10..160 words)   | total time so far 10m 55s #####
+08:03:34 E2 10 {'n': 6000, 'acc': 0.6878333333333333, 'f1': 0.8132043482596988, 'auc': 0.7211766278396814, 'tpr_at_5fpr': 0.2940889106008793, 'words': 10}
+08:03:42 E2 20 {'n': 6000, 'acc': 0.693, 'f1': 0.8156156156156156, 'auc': 0.7780775208620503, 'tpr_at_5fpr': 0.3827552515876893, 'words': 20}
+08:03:53 E2 40 {'n': 6000, 'acc': 0.7111666666666666, 'f1': 0.8238284029683847, 'auc': 0.8288764019313191, 'tpr_at_5fpr': 0.4504152418172936, 'words': 40}
+08:04:09 E2 80 {'n': 6000, 'acc': 0.7478333333333333, 'f1': 0.842313705054716, 'auc': 0.9004305176720622, 'tpr_at_5fpr': 0.6433805569125549, 'words': 80}
+08:04:30 E2 160 {'n': 6000, 'acc': 0.8608333333333333, 'f1': 0.9007016292068022, 'auc': 0.9362703385447235, 'tpr_at_5fpr': 0.7772349780166097, 'words': 160}
+08:04:30 
+08:04:30 ##### STAGE 5/8: adversarial attack test   | total time so far 12m 00s #####
+08:05:52 E3 done
+08:05:52 
+08:05:52 ##### STAGE 6/8: RAID model tested on MAGE and HC3   | total time so far 13m 21s #####
+08:08:50 RAID->MAGE {'n': 56792, 'acc': 0.6241548105366953, 'f1': 0.7065535682371218, 'auc': 0.7011324430816028, 'tpr_at_5fpr': 0.139427714071375}
+08:11:26 RAID->HC3 {'n': 52490, 'acc': 0.6794437035625833, 'f1': 0.7538403019574568, 'auc': 0.841619587629951, 'tpr_at_5fpr': 0.35374357020384833}
+08:11:26 
+08:11:26 ##### STAGE 7/8: train on MAGE, test on RAID (MAGE->RAID)   | total time so far 18m 55s #####
+08:11:26 Training on MAGE for MAGE->RAID
+08:12:21   word fit 55
+08:13:54   char fit 148
+08:15:12   stylo fit 226
+08:15:34 MAGE->RAID {'n': 9736, 'acc': 0.6081552999178307, 'f1': 0.6411438246637193, 'auc': 0.8445915026497245, 'tpr_at_5fpr': 0.4683043907948609}
+08:16:52 
+08:16:52 ##### STAGE 8/8: Hinglish false-positive test, then packaging   | total time so far 24m 21s #####
+08:16:57 E5 {'n': 5000, 'tau': 0.571626456605691, 'fpr_at_tau': 0.963, 'fpr_at_0_5': 0.9862, 'mean_score': 0.797705386151794}
+08:16:57 ALL DONE in 24m 26s. Send this file: C:\Users\Yusuf\Downloads\raid_results\RAID_RESULTS_TO_SEND.zip

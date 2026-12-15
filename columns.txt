@@ -1,0 +1,11 @@
+id
+adv_source_id
+source_id
+model
+decoding
+repetition_penalty
+attack
+domain
+title
+prompt
+generation
