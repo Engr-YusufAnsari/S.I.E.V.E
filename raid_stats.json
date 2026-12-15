@@ -1,0 +1,49 @@
+{
+ "rows": 5614564,
+ "human": 160450,
+ "chars": 8545546610,
+ "model": {
+  "llama-chat": 641807,
+  "mpt-chat": 641223,
+  "mpt": 641538,
+  "gpt2": 641540,
+  "mistral": 641762,
+  "mistral-chat": 641754,
+  "human": 160450,
+  "chatgpt": 320904,
+  "gpt3": 320901,
+  "cohere": 320901,
+  "gpt4": 320903,
+  "cohere-chat": 320881
+ },
+ "domain": {
+  "abstracts": 741554,
+  "books": 747991,
+  "news": 747483,
+  "poetry": 743249,
+  "recipes": 744173,
+  "reddit": 747021,
+  "reviews": 396026,
+  "wiki": 747067
+ },
+ "attack": {
+  "none": 467896,
+  "whitespace": 467896,
+  "upper_lower": 467896,
+  "synonym": 467895,
+  "perplexity_misspelling": 467896,
+  "paraphrase": 467676,
+  "number": 467896,
+  "insert_paragraphs": 467896,
+  "homoglyph": 467896,
+  "article_deletion": 467896,
+  "alternative_spelling": 467896,
+  "zero_width_space": 467929
+ },
+ "decoding": {
+  "greedy": 2727330,
+  "sampling": 2726784,
+  "NA": 160450
+ },
+ "seconds": 399
+}
