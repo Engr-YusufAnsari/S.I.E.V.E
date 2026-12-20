@@ -1,0 +1,74 @@
+{
+ "note": "balanced samples; same texts for every method",
+ "roberta_flipped": false,
+ "roberta_labels": {
+  "0": "Fake",
+  "1": "Real"
+ },
+ "RAID_test": {
+  "SIEVE_fused_RAIDtrained": {
+   "n": 2000,
+   "auc": 0.991785,
+   "tpr_at_5fpr": 0.963
+  },
+  "RoBERTa_OpenAI": {
+   "n": 2000,
+   "auc": 0.84039,
+   "tpr_at_5fpr": 0.585
+  },
+  "GPT2_loglik": {
+   "n": 2000,
+   "auc": 0.76309,
+   "tpr_at_5fpr": 0.368
+  },
+  "GPT2_logrank": {
+   "n": 2000,
+   "auc": 0.7797099999999999,
+   "tpr_at_5fpr": 0.393
+  }
+ },
+ "MAGE": {
+  "SIEVE_fused_RAIDtrained": {
+   "n": 1500,
+   "auc": 0.7149066666666667,
+   "tpr_at_5fpr": 0.15333333333333332
+  },
+  "RoBERTa_OpenAI": {
+   "n": 1500,
+   "auc": 0.7329600000000001,
+   "tpr_at_5fpr": 0.28
+  },
+  "GPT2_loglik": {
+   "n": 1500,
+   "auc": 0.6428817777777778,
+   "tpr_at_5fpr": 0.2906666666666667
+  },
+  "GPT2_logrank": {
+   "n": 1500,
+   "auc": 0.6583715555555556,
+   "tpr_at_5fpr": 0.2946666666666667
+  }
+ },
+ "HC3": {
+  "SIEVE_fused_RAIDtrained": {
+   "n": 1500,
+   "auc": 0.8346435555555555,
+   "tpr_at_5fpr": 0.35733333333333334
+  },
+  "RoBERTa_OpenAI": {
+   "n": 1500,
+   "auc": 0.9830737777777777,
+   "tpr_at_5fpr": 0.932
+  },
+  "GPT2_loglik": {
+   "n": 1500,
+   "auc": 0.9938897777777779,
+   "tpr_at_5fpr": 0.976
+  },
+  "GPT2_logrank": {
+   "n": 1500,
+   "auc": 0.9966293333333333,
+   "tpr_at_5fpr": 0.9906666666666667
+  }
+ }
+}
